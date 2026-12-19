@@ -1,5 +1,5 @@
 import pytest
-
+# test wafer model code
 from core import WaferModel, Defect, VALID, KEEPOUT, OUTSIDE
 
 
