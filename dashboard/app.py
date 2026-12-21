@@ -1,5 +1,5 @@
 """Streamlit dashboard for the wafer inspection path optimizer.
-
+hello world
 Run from the project folder:
     streamlit run dashboard/app.py
 """
